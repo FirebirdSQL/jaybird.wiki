@@ -36,7 +36,7 @@ The two example applications below rely on a database that has triggers for post
 
 ## Synchronous Event Handling
 
-[[SychronousEventNotifier.java]] is a simple program that illustrates the use of synchronous event handling with the `org.firebirdsql.event.FBEventManager`. It is invoked with the database path, username and password as commandline parameters, as well as the name of the event that should be waited for. For example, if the schema from [[create_event_db.sql]] is used, the program could be started as follows:
+[[SynchronousEventNotifier.java]] is a simple program that illustrates the use of synchronous event handling with the `org.firebirdsql.event.FBEventManager`. It is invoked with the database path, username and password as commandline parameters, as well as the name of the event that should be waited for. For example, if the schema from [[create_event_db.sql]] is used, the program could be started as follows:
 
     java SynchronousEventNotifier /tmp/test.gdb sysdba masterkey CUSTOMER_INSERT
 
