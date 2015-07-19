@@ -1,4 +1,4 @@
-TODO: Add more information
+_TODO: Add more information_
 
 LibreOffice / OpenOffice.org features an application called Base targeting the same niche as MS Access does. Base allows you to work with JDBC drivers to access databases. Unfortunately, the interpretation of the JDBC standard by Jaybird differs from the interpretation by OpenOffice / LibreOffice, so Jaybird 2.2.x provides a separate (pure-java) protocol to work with Base.
 
