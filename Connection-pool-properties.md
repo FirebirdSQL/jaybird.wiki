@@ -24,7 +24,7 @@ Property |Description
 ---------|-----------
 `blockingTimeout` |Maximum time in milliseconds during which application can be blocked waiting for a connection from the pool. If no free connection can be obtained, exception is thrown.
 `retryInterval` |Period in which pool will try to obtain new connection while blocking the application.
-pooling |Allows to switch connection pooling off.
-`statementPoo`ling` |Allows to switch statement pooling off.`
-pingStatement |Statement that will be used to 'ping' JDBC connection, in other words, to check if it is still alive. This statement must always succeed. Default is `SELECT cast(1 AS INTEGER) FROM RDB$DATABASE`.
+`pooling` |Allows to switch connection pooling off.
+`statementPooling` |Allows to switch statement pooling off.
+`pingStatement` |Statement that will be used to 'ping' JDBC connection, in other words, to check if it is still alive. This statement must always succeed. Default is `SELECT cast(1 AS INTEGER) FROM RDB$DATABASE`.
 `pingInterval` |Time during which connection is believed to be valid in any case. Pool 'pings' connection before giving it to the application only if more than specified amount of time passed since last 'ping'.
