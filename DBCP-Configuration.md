@@ -63,7 +63,7 @@ Sample configuration:
   </Context>
 ```
 
-Alternative
+Alternative (note: `FBWrappingDataSource` has been deprecated in Jaybird 2.0 and will be removed in Jaybird 3.0)
 
 ```xml
   <Context path="/dbTest" docBase="dbTest" 
