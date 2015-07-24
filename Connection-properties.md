@@ -19,3 +19,4 @@ Property |Description
 `tpbMapping` |TPB mapping for different transaction isolation modes.
 `defaultIsolation` |Default transaction isolation level. All newly created connections will have this isolation level. One of `TRANSACTION_READ_COMMITTED`, `TRANSACTION_REPEATABLE_READ`, `TRANSACTION_SERIALIZABLE`
 `defaultTransactionIsolation`|Integer value from `java.sql.Connection` interface corresponding to the transaction isolation level specified in isolation property.
+`useFirebirdAutocommit`|(**experimental**, since 2.2.9) enables the use of `isc_tpb_autocommit` in auto-commit mode. Real transaction commit only occurs at connection close, when disabling auto-commit or executing DDL.
