@@ -62,3 +62,45 @@ Sample configuration:
  
   </Context>
 ```
+
+Alternative
+
+```xml
+  <Context path="/dbTest" docBase="dbTest" 
+         debug="5" reloadable="true" crossContext="true">
+ 
+    <Logger className="org.apache.catalina.logger.FileLogger"
+           prefix="dbTest." suffix=".txt" timestamp="true"/>
+ 
+    <Resource name="jdbc/dbTest" auth="Container"
+        type="org.firebirdsql.pool.FBWrappingDataSource"/>
+ 
+    <ResourceParams name="jdbc/dbTest">
+      <parameter>
+        <name>factory</name>
+        <value>org.firebirdsql.pool.FBWrappingDataSource</value>  
+      </parameter>
+      <parameter>
+        <name>userName</name>
+        <value>SYSDBA</value>
+      </parameter>
+      <parameter>
+        <name>password</name>
+        <value>masterkey</value>
+      </parameter>
+      <parameter>
+        <name>database</name>
+        <value>localhost/3050:c:/database/EMPLOYEE.GDB</value>
+      </parameter>
+      <parameter>
+        <name>maxPoolSize</name>
+        <value>10</value>
+      </parameter>
+      <parameter>
+        <name>minPoolSize</name>
+        <value>3</value>
+      </parameter>
+    </ResourceParams>
+ 
+  </Context>
+```
