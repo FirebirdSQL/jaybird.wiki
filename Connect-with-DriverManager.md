@@ -1,3 +1,5 @@
+`java.sql.DriverManager` is the first and most simple way to access a JDBC driver. A type 4 JDBC driver does not require any special configuration. You make it available to your application via the classpath as any regular JDBC driver. Type 2 and Embedded Server JDBC drivers require a JNI link to access client or embedded server libraries. This puts additional requirements on the configuration. 
+
 # Obtaining a connection via DriverManager
 
 `java.sql.DriverManager` is the first and the most simple way to access drivers using JDBC driver. Starting with Java 6 (JDBC 4.0) the `DriverManager` will automatically load JDBC drivers that are on the classpath (provided the driver provides an entry in `/META-INF/services/java.sql.Driver`), removing the need for specifically loading a driver.
