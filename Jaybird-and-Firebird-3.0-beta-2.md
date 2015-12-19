@@ -4,7 +4,9 @@ Page applies to all recent Firebird 3 betas, RCs and snapshot versions.
 
 # Authentication
 
-Firebird 3 introduces a new authentication mechanism, combined with wire protocol encryption. This new authentication mechanism (SRP) is not supported by Jaybird 2.2.x and earlier when you use the pure java wire protocol (the default). We plan to provide support in Jaybird 3.1, or maybe in Jaybird 3.0.
+Firebird 3 introduces a new authentication mechanism, combined with wire protocol encryption. This new authentication mechanism (SRP) is not supported by Jaybird 2.2.x and earlier when you use the pure java wire protocol (the default).
+
+SRP will be supported in Jaybird 3.0, we plan to provide support for wire encryption in Jaybird 3.1, or maybe in Jaybird 3.0.
 
 ## Wire encryption
 
