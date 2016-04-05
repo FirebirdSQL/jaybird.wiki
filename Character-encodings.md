@@ -39,6 +39,6 @@ WIN1251 |Cp1251 |Windows Cyrillic
 WIN1252 |Cp1252 |Windows Latin-1
 WIN1253 |Cp1253 |Windows Greek
 WIN1254 |Cp1254 |Windows Turkish
-WIN1255 |Cp1255 |-
-WIN1256 |Cp1256 |-
-WIN1257 |Cp1257 |-
+WIN1255 |Cp1255 |Windows Hebrew
+WIN1256 |Cp1256 |Windows Arabic
+WIN1257 |Cp1257 |Windows Baltic
