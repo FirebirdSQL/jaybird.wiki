@@ -1,6 +1,13 @@
+Supported servers for Jaybird 3.0.x
+
+- Firebird 3.0 (no support for wire encryption/wire compression)
+- Firebird 2.5.x
+- Firebird 2.1.x
+- Firebird 2.0.x (support will be dropped in Jaybird 3.1)
+
 Supported servers for Jaybird 2.2.x
 
-- Firebird 3.0 beta 2 (no support for wire encryption/Srp authentication)
+- Firebird 3.0 (no support for wire encryption/wire compression/Srp authentication)
 - Firebird 2.5.x
 - Firebird 2.1.x
 - Firebird 2.0.x (support will be dropped in Jaybird 3.1)
