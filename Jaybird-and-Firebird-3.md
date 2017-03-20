@@ -1,4 +1,4 @@
-Firebird 3.0 was just released, see ["Firebird 3.0 is released"](http://www.firebirdsql.org/en/news/firebird-3-0-is-released/). This article describes how to use Firebird 3.0 with Jaybird.
+This article describes how to use Firebird 3.0 with Jaybird.
 
 # Jaybird 3
 
