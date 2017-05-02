@@ -2,15 +2,15 @@ This article describes how to use Firebird 3.0 with Jaybird.
 
 # Jaybird 3
 
-## Authentication
-
-Jaybird 3 supports the new SRP authentication mechanism. See the Firebird 3 release notes for details.
-
 ## Wire encryption
 
 Jaybird 3.0 does not support the new wire encryption, to get Jaybird to work with Firebird 3, it is necessary to change the `WireCrypt` setting from its default `Required` to `Enabled` (or `Disabled`, but that is not advisable as that will also disable it for clients that do support wire encryption).
 
     WireCrypt = Enabled
+
+## Authentication
+
+Jaybird 3 supports the new SRP authentication mechanism. See the Firebird 3 release notes for details.
 
 # Jaybird 2.2 and earlier
 
