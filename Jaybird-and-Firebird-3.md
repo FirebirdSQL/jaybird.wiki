@@ -24,11 +24,11 @@ Jaybird 2.2.x does not support the new wire encryption, to get Jaybird to work w
 
 Firebird 3 introduces a new authentication mechanism, combined with wire protocol encryption. This new authentication mechanism (SRP) is not supported by Jaybird 2.2.x and earlier when you use the pure java wire protocol (the default).
 
-SRP will be supported in Jaybird 3.0, we plan to provide support for wire encryption in Jaybird 3.1, or maybe in Jaybird 3.0.
+SRP will be supported in Jaybird 3.0, we plan to provide support for wire encryption in Jaybird 3.1.
 
 ### Pure Java authentication
 
-For the pure java wire protocol to authenticate to Firebird 3 you need to enable legacy authentication and correctly setup your users.
+For the Jaybird 2.2 pure java wire protocol to authenticate to Firebird 3 you need to enable legacy authentication and correctly setup your users. If you are using Jaybird 3.0 this is not necessary.
 
 Setting up legacy authentication for Firebird 3 requires modifying the `firebird.conf` by adding (or modifying) the line with `AuthServer =` :
 
