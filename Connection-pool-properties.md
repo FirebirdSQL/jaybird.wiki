@@ -1,6 +1,6 @@
 _This information is outdated_
 
-**NOTE The connection pool has been deprecated and will be removed in Jaybird 3.0**
+**NOTE The connection pool has been deprecated and has been removed in Jaybird 3.0**
 
 Connection pooling is available by using JDBC 2 Standard Extension interfaces. Jaybird provides following implementations:
 
