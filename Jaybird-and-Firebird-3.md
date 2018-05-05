@@ -4,13 +4,19 @@ This article describes how to use Firebird 3.0 with Jaybird.
 
 ## Wire encryption
 
-Jaybird 3.0 does not support the new wire encryption, to get Jaybird to work with Firebird 3, it is necessary to change the `WireCrypt` setting from its default `Required` to `Enabled` (or `Disabled`, but that is not advisable as that will also disable it for clients that do support wire encryption).
+Jaybird 3.0.4 and higher support Firebird 3 wire encryption
+
+Jaybird 3.0 versions earlier than 3.0.4 do not support the new wire encryption. To get Jaybird to work with Firebird 3, either upgrade to Jaybird 3.0.4 or higher, or change the `WireCrypt` setting from its default `Required` to `Enabled` (or `Disabled`, but that is not advisable as that will also disable it for clients that do support wire encryption).
 
     WireCrypt = Enabled
 
 ## Authentication
 
 Jaybird 3 supports the new SRP authentication mechanism. See the Firebird 3 release notes for details.
+
+## Database encryption
+
+Support for database encryption callbacks was introduced in Jaybird 3.0.4. See the Jaybird 3.0.x release notes, section [Database encryption support](https://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.x/release_notes.html#database-encryption-support) for details.
 
 # Jaybird 2.2 and earlier
 
