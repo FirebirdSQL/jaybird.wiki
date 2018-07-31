@@ -24,7 +24,7 @@ Where jdkXX is either jdk18, or jdk17.
 
 In depth manual on the use of Jaybird: [The Jaybird 2.1 JDBC Driver Programmer's Manual](http://www.firebirdsql.org/file/documentation/drivers_documentation/Jaybird_2_1_JDBC_driver_manual.pdf)
 
-This manual has not been updated for Jaybird 2.2; we hope to provide a new version around the release of Jaybird 3.0.
+This manual has not been updated for Jaybird 2.2 and 3.0; we are working on updating it, see https://github.com/FirebirdSQL/jaybird-manual.
 
 ## Release notes
 
