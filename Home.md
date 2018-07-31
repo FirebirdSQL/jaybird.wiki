@@ -8,14 +8,14 @@ You can download the latest version of Jaybird from the [releases section](https
 
 ### Maven
 
-Jaybird 3.0.0 is also available on Maven
+Jaybird 3.0.4 is also available on Maven
 
 Depency info:
 
 ```xml
 <groupId>org.firebirdsql.jdbc</groupId>
 <artifactId>jaybird-jdkXX</artifactId>
-<version>3.0.0</version>
+<version>3.0.4</version>
 ```
 
 Where jdkXX is either jdk18, or jdk17.
@@ -28,8 +28,8 @@ This manual has not been updated for Jaybird 2.2; we hope to provide a new versi
 
 ## Release notes
 
-* [Jaybird 3.0.0 release notes](http://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.0/release_notes.html)
+* [Jaybird 3.0.x release notes](http://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.x/release_notes.html)
 
 ## Javadoc
 
-* [Jaybird 3.0.0 javadoc (Java 8)](http://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.0/docs/)
+* [Jaybird 3.0.x javadoc (Java 8)](http://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.x/docs/)
