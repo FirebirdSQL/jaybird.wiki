@@ -10,6 +10,8 @@ Jaybird 3.0 versions earlier than 3.0.4 do not support the new wire encryption. 
 
     WireCrypt = Enabled
 
+To be able to connect with wire encryption, the authentication plugin needs to be able to generate an encryption key. This is only possible with `Srp` and, in Firebird 4 and higher, `Win_Sspi`. If you want to be able to connect with the `Legacy_Auth` plugin, you will need to relax the `WireCrypt` setting to `Enabled`. We strongly advice you to switch to `Srp` or `Srp256`.
+
 ## Authentication
 
 Jaybird 3 supports the new SRP authentication mechanism. See the Firebird 3 release notes for details.
