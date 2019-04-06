@@ -4,21 +4,59 @@ This driver is based on both the JCA standard for application server connections
 
 # Supported Firebird versions
 
-Jaybird 2.2.x was tested against Firebird 2.1.7 and 2.5.4, but should also support other Firebird versions from 1.0 and up. The Type 2 and embedded server JDBC drivers require the appropriate JNI library. Pre-compiled JNI binaries for Win32 and Win64 and Linux platforms are shipped in the default installation, other platforms require porting/building the JNI library for that platform.
+## Jaybird 3
 
-The next version of Jaybird (3.0) will drop formal support for Firebird 1.x (although in general we expect the driver to work).
+Jaybird 3 was tested against Firebird 2.5.8, and 3.0.4, but should also support other Firebird versions from 2.0 and up. Firebird 4 is not fully supported in Jaybird 3.x.
 
-This driver does not supports Interbase servers due to Firebird-specific changes in the protocol and database attachment parameters that are sent to the server.
+Formal support for Firebird 1.x has been dropped (although in general we expect the driver to work). The Type 2 and embedded server JDBC drivers use JNA to access the Firebird client or embedded library.
+
+Jaybird 3 is the last version to support Firebird 2.0 and 2.1.
+
+### Notes on Firebird 3 support
+
+Jaybird 3.0.4 added support for wire protocol encryption and database encryption. See [Wire encryption support](https://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.x/release_notes.html#wire-encryption-support) and [Database encryption support](https://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.x/release_notes.html#database-encryption-support) for more information. 
+
+Jaybird 3 does not support the Firebird 3 zlib compression.
+
+### Notes on Firebird 4 support
+
+Jaybird 3 can connect and query Firebird 4. Longer object names are supported. 
+
+The new data types introduced in Firebird 4 are not supported. Support for data types like `DECFLOAT` and `NUMERIC`/`DECIMAL` with precision higher than 18 will be introduced in Jaybird 4.
+
+The Srp256 authentication plugin is supported, but the other SrpNNN plugins are not.
+
+Jaybird 3 does not support the Firebird 4 zlib compression.
+
+## Jaybird 2.2
+
+Jaybird 2.2.x was tested against Firebird 2.5.8 and 3.0.4, but should also support other Firebird versions from 1.0 and up. The Type 2 and embedded server JDBC drivers require the appropriate JNI library. Pre-compiled JNI binaries for Win32 and Win64 and Linux platforms are shipped in the default installation, other platforms require porting/building the JNI library for that platform.
+
+Using Jaybird 2.2 on Firebird 3 requires some specific configuration changes from the Firebird 3 defaults, see also [Jaybird and Firebird 3](https://github.com/FirebirdSQL/jaybird/wiki/Jaybird-and-Firebird-3).
+
+## General
+
+This driver does not support InterBase servers due to Firebird-specific changes in the protocol and database attachment parameters that are sent to the server.
 
 # Supported Java versions
 
-Jaybird 2.2.x supports Java 6 (JDBC 4.0), Java 7 (JDBC 4.1), Java 8 (JDBC 4.2). Support for earlier Java versions has been dropped. Support for Java 8 (JDBC 4.2) has been added in Jaybird 2.2.4. Support for Java 5 (JDBC 3.0) has been dropped after Jaybird 2.2.7.
+## Jaybird 3
 
-The next version of Jaybird (3.0) will drop support for Java 6 (JDBC 4.0).
+Jaybird 3 supports Java 7 (JDBC 4.1), Java 8 (JDBC 4.2), and Java 9 - 11 (JDBC 4.3). Support for earlier Java versions has been dropped.
+
+For the time being, there will be no Java 9+ specific builds, the Java 8 builds have the same source and all JDBC 4.3 related functionality.
+
+Given the limited support period for Java 9 and higher versions, we may limit support on those versions to the most recent LTS version and the latest release.
+
+Jaybird 3.0 is not modularized, but since Jaybird 3.0.3, it declares the automatic module name `org.firebirdsql.jaybird`.
+
+## Jaybird 2.2
+
+Jaybird 2.2.x supports Java 6 (JDBC 4.0), Java 7 (JDBC 4.1), Java 8 (JDBC 4.2). Support for earlier Java versions has been dropped. Support for Java 8 (JDBC 4.2) has been added in Jaybird 2.2.4. Support for Java 5 (JDBC 3.0) has been dropped after Jaybird 2.2.7.
 
 # JDBC Extensions
 
-Jaybird 2.2 provides extensions to some JDBC interfaces. All extension interfaces are released under a modified BSD license, on "AS IS" basis. This should make linking safe from the legal point of view. All classes belong to the `org.firebirdsql.jdbc.*` package.
+Jaybird provides extensions to some JDBC interfaces. All extension interfaces are released under a modified BSD license, on "AS IS" basis. This should make linking safe from the legal point of view. All classes belong to the `org.firebirdsql.jdbc.*` package.
 
 More information can be found on our [[JDBC Extensions]] page.
 
