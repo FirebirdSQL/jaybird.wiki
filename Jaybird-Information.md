@@ -4,13 +4,35 @@ This driver is based on both the JCA standard for application server connections
 
 # Supported Firebird versions
 
+## Jaybird 4
+
+Jaybird 4 was tested against Firebird 2.5.9, 3.0.5 and a recent snapshot of Firebird 4. Earlier versions are not supported.
+
+Formal support for Firebird 2.0 and 2.1 has been dropped. The Type 2 and embedded server JDBC drivers use JNA to access the Firebird client or embedded library.
+
+### Notes on Firebird 4 support
+
+The new data types introduced in Firebird 4 - `DECFLOAT`, `TIME WITH TIME ZONE`, `TIMESTAMP WITH TIME ZONE` and `NUMERIC`/`DECIMAL` with a precision between 19 and 38 - are supported.
+
+Jaybird 4 supports the Firebird 4 zlib compression.
+
+Jaybird 4 does not support the Firebird 4 Chacha wirecrypt plugin.
+
+Jaybird 4 does not support the new batch protocol.
+
+### Notes on Firebird 3 support
+
+Jaybird 4 supports the Firebird 3 zlib compression.
+
 ## Jaybird 3
 
-Jaybird 3 was tested against Firebird 2.5.8, and 3.0.4, but should also support other Firebird versions from 2.0 and up. Firebird 4 is not fully supported in Jaybird 3.x.
+Jaybird 3 was tested against Firebird 2.5.9, and 3.0.5, but should also support other Firebird versions from 2.0 and up. Firebird 4 is not fully supported in Jaybird 3.x.
 
 Formal support for Firebird 1.x has been dropped (although in general we expect the driver to work). The Type 2 and embedded server JDBC drivers use JNA to access the Firebird client or embedded library.
 
 Jaybird 3 is the last version to support Firebird 2.0 and 2.1.
+
+Jaybird 3 currently receive maintenance updates, but we recommend upgrading to Jaybird 4.
 
 ### Notes on Firebird 3 support
 
@@ -34,11 +56,21 @@ Jaybird 2.2.x was tested against Firebird 2.5.8 and 3.0.4, but should also suppo
 
 Using Jaybird 2.2 on Firebird 3 requires some specific configuration changes from the Firebird 3 defaults, see also [Jaybird and Firebird 3](https://github.com/FirebirdSQL/jaybird/wiki/Jaybird-and-Firebird-3).
 
+Jaybird 2.2 is end-of-life and will no longer support updates. We recommend upgrading to Jaybird 4.
+
 ## General
 
 This driver does not support InterBase servers due to Firebird-specific changes in the protocol and database attachment parameters that are sent to the server.
 
 # Supported Java versions
+
+## Jaybird 4
+
+Jaybird 4 supports Java 7 (JDBC 4.1), Java 8 (JDBC 4.2), and Java 11+ (JDBC 4.3). The Java 11 build uses the same sources as the Java 8 version.
+
+Given the limited support period for Java 9 and higher versions, we limit support on those versions to the most recent LTS version and the latest release.
+
+Jaybird 4 is not modularized, but declares the automatic module name `org.firebirdsql.jaybird`.
 
 ## Jaybird 3
 
