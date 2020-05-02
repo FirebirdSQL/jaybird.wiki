@@ -2,13 +2,25 @@ The roadmap below is only our estimates, significant changes may happen during d
 
 # Released versions
 
+## Jaybird 4
+
+Jaybird 4 is the current release branch (_Branch_4_0_). We will release new versions when needed.
+
+Focus of Jaybird 4.0.x is bug fixes, but occasionally we will also introduce improvements that we think can't wait until Jaybird 5.
+
+Currently we are planning to release Jaybird 4.0.1 in August 2020 (or earlier when Firebird 4 is released before that time). See the Firebird tracker for [version 4.0.1](http://tracker.firebirdsql.org/browse/JDBC/fixforversion/10921) for details on the bugs to be fixed.
+
+## Jaybird 3.1
+
+The version initially announced as Jaybird 3.1 has been renumbered to Jaybird 4.
+
 ## Jaybird 3
 
-Jaybird 3 is the current release branch (_Branch_3_0_). We will release new versions when needed.
+Jaybird 3 is the previous release branch (_Branch_3_0_). We will release new versions when needed.
 
-Focus of Jaybird 3.0.x is bug fixes, but occasionally we will also introduce improvements that we think can't wait until Jaybird 4.
+Focus of Jaybird 3.0.x is bug fixes, but occasionally we will also introduce improvements that we think can't wait until Jaybird 5.
 
-Currently we are planning to release Jaybird 3.0.6 in May 2019. See the Firebird tracker for [version 3.0.6](http://tracker.firebirdsql.org/browse/JDBC/fixforversion/10883) for details on the bugs to be fixed.
+Currently we are planning to release Jaybird 3.0.9 in August 2020. See the Firebird tracker for [version 3.0.9](http://tracker.firebirdsql.org/browse/JDBC/fixforversion/10917) for details on the bugs to be fixed.
 
 ## Jaybird 2.3
 
@@ -16,24 +28,14 @@ Jaybird 2.3 has been renumbered to Jaybird 3 due to the large number of changes 
 
 ## Jaybird 2.2.x
 
-Jaybird 2.2.x is the previous release branch (_Branch_2_2_). Jaybird 2.2.15 is the last release of Jaybird 2.2.x, and no future versions are planned.
+Jaybird 2.2.x is a previous release branch (_Branch_2_2_). Jaybird 2.2.15 is the last release of Jaybird 2.2.x, and no future versions are planned.
 
 # Planned versions
 
-## Jaybird 3.1
-
-The version initially announced as Jaybird 3.1 has been renumbered to Jaybird 4.
-
-## Jaybird 4
-
-The planning for Jaybird 4 is fluid. We plan to add support for the new Firebird 3.0 wire encryption (_[done](http://tracker.firebirdsql.org/browse/JDBC-415)_), and add support for new Firebird 4 features like `DECFLOAT`, extended precision for `DECIMAL`/`NUMERIC` and `WITH TIME ZONE` datatypes.
-
-The first beta release for Jaybird 4 is expected in May or June 2019.
-
-See the Firebird tracker for [version 4](http://tracker.firebirdsql.org/browse/JDBC/fixforversion/10441) for items currently planned. Note that presence on the list does not necessarily mean the change will actually make it into Jaybird 4.
-
 ## Jaybird 5
 
-Jaybird 5 will focus on restructuring Jaybird to remove the dependency on JCA. Likely JCA support will be removed entirely, or at least refactored so it is not central to the Jaybird implementation.
+The planning for Jaybird 5 is fluid. Jaybird 5 will focus on restructuring Jaybird to remove the dependency on JCA (_[done](http://tracker.firebirdsql.org/browse/JDBC-618)_), and general code cleanup and refactoring. In addition, we might implement additional protocol improvements of Firebird 4 (ie the batch protocol).
+
+Jaybird 5 will drop support for Java 7, and - depending on the release timeline - may drop support for Java 8.
 
 See the Firebird tracker for [version 5](http://tracker.firebirdsql.org/browse/JDBC/fixforversion/10871) for items currently planned. Note that presence on the list does not necessarily mean the change will actually make it into Jaybird 5.
