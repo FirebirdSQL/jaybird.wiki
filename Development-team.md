@@ -1,6 +1,6 @@
 # Current team
 
-Project lead: **Mark Rotteveel**. Mark joined Jaybird in July 2011. In November 2012 he took over the project lead position from Roman Rokytskyy. His currently working on including the wire protocol improvements of Firebird 2.1 and later into Jaybird, and further improving compliance with JDBC 4.x.
+Project lead: **Mark Rotteveel**. Mark joined Jaybird in July 2011. In November 2012 he took over the project lead position from Roman Rokytskyy.
 
 # Past team
 
