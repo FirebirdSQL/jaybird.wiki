@@ -1,4 +1,4 @@
-List of connection properties (_incomplete_, see [Extended connection properties](https://firebirdsql.github.io/jaybird-manual/jaybird_manual.html#connectionproperties) in _Jaybird JDBC Driver Java Programmer’s Manual_ for more complete list)
+List of connection properties (_incomplete_, see [Extended connection properties](https://firebirdsql.github.io/jaybird-manual/jaybird_manual.html#connectionproperties) in _Jaybird JDBC Driver Java Programmer’s Manual_ for a complete list)
 
 Property |Description
 ---------|-----------
