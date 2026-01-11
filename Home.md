@@ -1,37 +1,59 @@
 <!-- title: Jaybird -->
 
-Jaybird is a JCA/JDBC driver for [Firebird](http://www.firebirdsql.org/). Jaybird is the way to access Firebird databases from a Java application (or any other language running in the JVM).
+Jaybird is a JDBC driver for [Firebird](https://firebirdsql.org/). Jaybird is the way to access Firebird databases from Java applications (or any other language running in the JVM).
 
 ## Download
 
-You can download the latest version of Jaybird from the [releases section](https://github.com/FirebirdSQL/jaybird/releases) or from the [JDBC section on the Firebird website](http://www.firebirdsql.org/en/jdbc-driver/). 
+You can download the latest version of Jaybird from the [releases section](https://github.com/FirebirdSQL/jaybird/releases), or from the [JDBC section on the Firebird website](https://firebirdsql.org/en/jdbc-driver/). 
 
 ### Maven
 
-Jaybird 3.0.5 is also available on Maven
+Jaybird 6.0.3 is also available on Maven:
 
-Depency info:
+Dependency info:
 
 ```xml
-<groupId>org.firebirdsql.jdbc</groupId>
-<artifactId>jaybird-jdkXX</artifactId>
-<version>3.0.5</version>
+<dependency>
+  <groupId>org.firebirdsql.jdbc</groupId>
+  <artifactId>jaybird</artifactId>
+  <version>6.0.3</version>
+</dependency>
 ```
 
-Where jdkXX is either jdk18, or jdk17.
+Jaybird 6 requires Java 17 or higher. For more information, see also [Getting Jaybird 6](https://firebirdsql.org/docs/drivers/java/6.0.x/release_notes.html#getting-jaybird-6) in the Jaybird 6.0.x Release Notes.
+
+For Java 8 or Java 11 support, use Jaybird 5:
+
+```xml
+<dependency>
+  <groupId>org.firebirdsql.jdbc</groupId>
+  <artifactId>jaybird</artifactId>
+  <version>5.0.10.java11</version>
+</dependency>
+```
+
+(For Java 8, use version `5.0.10.java8`.)
+
+For more information, see also [Getting Jaybird 5](https://firebirdsql.org/docs/drivers/java/5.0.x/release_notes.html#getting-jaybird-5) in the Jaybird 5.0.x Release Notes.
 
 ## Programmer's manual
 
-In depth manual on the use of Jaybird: [The Jaybird 2.1 JDBC Driver Programmer's Manual](http://www.firebirdsql.org/file/documentation/drivers_documentation/Jaybird_2_1_JDBC_driver_manual.pdf)
+We provide an in-depth manual on the use of Jaybird: [Jaybird JDBC Driver Java Programmer's Manual](https://firebirdsql.github.io/jaybird-manual/jaybird_manual.html).
 
-This manual has not been updated for Jaybird 2.2 and 3.0; we are working on updating it, see https://github.com/FirebirdSQL/jaybird-manual.
+Also read the [Jaybird Frequently Asked Questions](https://firebirdsql.org/docs/drivers/java/faq.html).
 
 ## Release notes
 
-* [Jaybird 3.0.x release notes](http://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.x/release_notes.html)
-* [Jaybird 2.2.x release notes](http://www.firebirdsql.org/file/documentation/drivers_documentation/java/2.2.x/release_notes.html)
+* [Jaybird 6.0.x release notes](https://firebirdsql.org/docs/drivers/java/6.0.x/release_notes.html)
+* [Jaybird 5.0.x release notes](https://firebirdsql.org/docs/drivers/java/5.0.x/release_notes.html)
+* [Jaybird 4.0.x release notes](https://firebirdsql.org/docs/drivers/java/4.0.x/release_notes.html)
+* [Jaybird 3.0.x release notes](https://firebirdsql.org/docs/drivers/java/3.0.x/release_notes.html)
+* [Jaybird 2.2.x release notes](https://firebirdsql.org/docs/drivers/java/2.2.x/release_notes.html)
 
 ## Javadoc
 
-* [Jaybird 3.0.x javadoc (Java 8)](http://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.x/docs/)
-* [Jaybird 2.2.x javadoc (Java 8)](http://www.firebirdsql.org/file/documentation/drivers_documentation/java/2.2.x/docs/)
+* [Jaybird 6.0.x javadoc](https://firebirdsql.org/docs/drivers/java/6.0.x/docs/)
+* [Jaybird 5.0.x javadoc](https://firebirdsql.org/docs/drivers/java/5.0.x/docs/)
+* [Jaybird 4.0.x javadoc](https://firebirdsql.org/docs/drivers/java/4.0.x/docs/)
+* [Jaybird 3.0.x javadoc](https://firebirdsql.org/docs/drivers/java/3.0.x/docs/)
+* [Jaybird 2.2.x javadoc](https://firebirdsql.org/docs/drivers/java/2.2.x/docs/)
