@@ -38,7 +38,7 @@ For more information, see also [Getting Jaybird 5](https://firebirdsql.org/docs/
 
 ## Programmer's manual
 
-We provide an in-depth manual on the use of Jaybird: [Jaybird JDBC Driver Java Programmer's Manual](https://firebirdsql.github.io/jaybird-manual/jaybird_manual.html).
+We provide an in-depth manual on the use of Jaybird: [Jaybird JDBC Driver Java Programmer's Manual](https://firebirdsql.github.io/jaybird-manual/jaybird_manual.html) ([PDF](https://firebirdsql.github.io/jaybird-manual/jaybird_manual.pdf)).
 
 Also read the [Jaybird Frequently Asked Questions](https://firebirdsql.org/docs/drivers/java/faq.html).
 
