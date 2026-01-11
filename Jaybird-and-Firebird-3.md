@@ -122,4 +122,4 @@ Other operations, including retrieving generated keys, will work for this column
 
 # Other issues
 
-There currently are no issues. If you come across any problems with using Jaybird on Firebird 3, please report them on Firebird-Java or in the [Firebird JDBC tracker](http://tracker.firebirdsql.org/browse/JDBC).
+There currently are no other known issues. If you come across any problems with using Jaybird on Firebird 3, please report them on [firebird-java](https://groups.google.com/g/firebird-java) or in the [Jaybird issue tracker](https://github.com/FirebirdSQL/jaybird/issues).
