@@ -12,11 +12,13 @@ POST_EVENT 'EVENT_NAME';
 
 The name of an event can also be supplied by a value fetched from the database.
 
-A much more thorough explanation of the events mechanism can be found in [The Power of Firebird Events](http://www.firebirdsql.org/file/documentation/papers_presentations/Power_Firebird_events.pdf) and [Borland InterBase Events whitepaper (internet archive)](https://web.archive.org/web/20071030162637/http://www.borland.com/resources/en/pdf/white_papers/ib_events.pdf).
+A much more thorough explanation of the events mechanism can be found in [The Power of Firebird Events](https://firebirdsql.org/file/documentation/papers_presentations/Power_Firebird_events.pdf) and [Borland InterBase Events whitepaper (internet archive)](https://web.archive.org/web/20071030162637/http://www.borland.com/resources/en/pdf/white_papers/ib_events.pdf).
 
 # Events in Jaybird
 
 Starting from Jaybird 2.1, there is a java implementation for event notification. The `org.firebirdsql.event.FBEventManager` allows for both synchronous and asynchronous consumption of events. The basic setup of a `FBEventManager` is very similar to that of Jaybird's Services API Manager implementation, with getters and setters for the basic connection information to the target database.
+
+Also see the chapter [Working with Events](https://firebirdsql.github.io/jaybird-manual/jaybird_manual.html#events) in the _Jaybird JDBC Driver Java Programmer's Manual_.
 
 ## Synchronous Event Handling
 
