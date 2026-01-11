@@ -1,3 +1,5 @@
+A more up-to-date version of this page can be found in appendix [Character Encodings](https://firebirdsql.github.io/jaybird-manual/jaybird_manual.html#characterencoding) in the _Jaybird JDBC Driver Java Programmer's Manual_.
+
 # Encodings Types
 
 Firebird uses character encodings in two different areas:
