@@ -1,4 +1,4 @@
-This article describes how to use Firebird 3.0 with Jaybird.
+This article describes how to use Firebird 3.0 with Jaybird 3.0 and 2.2.
 
 # Jaybird 3
 
@@ -18,7 +18,7 @@ Jaybird 3 supports the new SRP authentication mechanism. See the Firebird 3 rele
 
 ## Database encryption
 
-Support for database encryption callbacks was introduced in Jaybird 3.0.4. See the Jaybird 3.0.x release notes, section [Database encryption support](https://www.firebirdsql.org/file/documentation/drivers_documentation/java/3.0.x/release_notes.html#database-encryption-support) for details.
+Support for database encryption callbacks was introduced in Jaybird 3.0.4. See the _Jaybird JDBC Driver Java Programmer's Manual_, section [Database encryption support](https://firebirdsql.github.io/jaybird-manual/jaybird_manual.html#ref-dbcrypt) for details.
 
 # Jaybird 2.2 and earlier
 
@@ -32,7 +32,7 @@ Jaybird 2.2.x does not support the new wire encryption, to get Jaybird to work w
 
 Firebird 3 introduces a new authentication mechanism, combined with wire protocol encryption. This new authentication mechanism (SRP) is not supported by Jaybird 2.2.x and earlier when you use the pure java wire protocol (the default).
 
-SRP will be supported in Jaybird 3.0, we plan to provide support for wire encryption in Jaybird 3.1.
+SRP is supported in Jaybird 3.0, wire encryption since Jaybird 3.0.4.
 
 ### Pure Java authentication
 
@@ -48,13 +48,13 @@ The option `Srp` is the default new authentication, `Win_Sspi` is for the truste
 
 #### Using SQL user management
 
-By default users created through SQL user management, the services API, `gsec` or another way will be setup for `Srp`. These users don't exist for the legacy authentication and trying to authenticate will result in the Exception: `org.firebirdsql.jdbc.FBSQLException: GDS Exception. 335544472. Your user name and password are not defined. Ask your database administrator to set up a Firebird login`.
+By default users created through SQL user management, the services API, `gsec` or another way will be setup for `Srp`. These users don't exist for the legacy authentication and trying to authenticate will result in the Exception: _"org.firebirdsql.jdbc.FBSQLException: GDS Exception. 335544472. Your user name and password are not defined. Ask your database administrator to set up a Firebird login"_.
 
 To setup a user for the legacy authentication, you need to change the `UserManager` in the `firebird.conf` to:
 
     UserManager = Srp, Legacy_UserManager
 
-The default value is `UserManager = Srp`. Restart Firebird server after changing this. Next you need to create the user, for example to create a user `jaybird` with password `jdbc`. This can be done using the new SQL based user management (eg through ISQL or Flamerobin with the sysdba account):
+The default value is `UserManager = Srp`. Restart Firebird server after changing this. Next you need to create the user, for example to create a user `jaybird` with password `jdbc`. This can be done using the new SQL based user management (e.g. through ISQL or Flamerobin with the sysdba account):
 
 ```sql
 CREATE USER jaybird PASSWORD 'jdbc' USING PLUGIN Legacy_UserManager
@@ -66,7 +66,7 @@ If you want to use the - deprecated(!) - gsec or servicemanager, you need to cha
 
     UserManager = Legacy_UserManager
 
-You don’t need to restart the Firebird service after changing this if you are going to use `gsec` (TODO: Also for services API?).
+You don't need to restart the Firebird service after changing this if you are going to use `gsec` (TODO: Also for services API?).
 
 To create the user, for example user `jaybird` with password `jdbc`:
 
