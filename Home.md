@@ -8,7 +8,7 @@ You can download the latest version of Jaybird from the [releases section](https
 
 ### Maven
 
-Jaybird 6.0.3 is also available on Maven:
+Jaybird 6.0.5 is also available on Maven:
 
 Dependency info:
 
@@ -16,7 +16,7 @@ Dependency info:
 <dependency>
   <groupId>org.firebirdsql.jdbc</groupId>
   <artifactId>jaybird</artifactId>
-  <version>6.0.3</version>
+  <version>6.0.5</version>
 </dependency>
 ```
 
@@ -28,11 +28,11 @@ For Java 8 or Java 11 support, use Jaybird 5:
 <dependency>
   <groupId>org.firebirdsql.jdbc</groupId>
   <artifactId>jaybird</artifactId>
-  <version>5.0.10.java11</version>
+  <version>5.0.12.java11</version>
 </dependency>
 ```
 
-(For Java 8, use version `5.0.10.java8`.)
+(For Java 8, use version `5.0.12.java8`.)
 
 For more information, see also [Getting Jaybird 5](https://firebirdsql.org/docs/drivers/java/5.0.x/release_notes.html#getting-jaybird-5) in the Jaybird 5.0.x Release Notes.
 
